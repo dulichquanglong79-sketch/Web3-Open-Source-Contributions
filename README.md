@@ -134,6 +134,5 @@ Governance attacks and manipulation.
 
 Smart contract vulnerabilities.
 
-Difficult decision-making processes.
 
-Unequal distribution of voting power.
+
