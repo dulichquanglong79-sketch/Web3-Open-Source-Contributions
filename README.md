@@ -68,3 +68,8 @@ I want to build practical experience and learn from developers around the world.
 Open source is an important part of the Web3 ecosystem. By learning, collaborating, and contributing, developers can help improve blockchain technology and build a stronger decentralized community.
 Learn Together, Build Together, and Contribute to Web3!
 ****Understanding DAO – Decentralized Autonomous Organizations**
+1. What Is a DAO?
+
+A Decentralized Autonomous Organization (DAO) is an organization that uses blockchain technology and smart contracts to coordinate activities and manage decisions.
+
+Instead of relying entirely on traditional management structures, DAO members can participate in decision-making through transparent governance systems.
