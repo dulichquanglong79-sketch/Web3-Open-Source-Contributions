@@ -15,6 +15,11 @@ Fixing bugs and improving existing code.
 Writing technical documentation.
 
 Improving README files.
+4. Open Source in the Web3 Ecosystem
+
+The Web3 ecosystem includes many open-source projects related to blockchain infrastructure, smart contracts, wallets, and decentralized applications.
+
+Developers can explore projects built around Ethereum, Base, Solidity, and other blockchain technologies.
 
 Reporting software issues.
 
