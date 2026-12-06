@@ -8,3 +8,18 @@ Open source refers to software whose source code is publicly available. Develope
 Open source contributions help developers improve their technical skills, collaborate with others, and gain practical experience.
 
 They also help projects become more reliable and useful to the community.
+3. Types of Open Source Contributions
+
+Fixing bugs and improving existing code.
+
+Writing technical documentation.
+
+Improving README files.
+
+Reporting software issues.
+
+Reviewing code changes.
+
+Adding new features.
+
+Writing and improving tests.
