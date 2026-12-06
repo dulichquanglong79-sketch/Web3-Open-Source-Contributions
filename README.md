@@ -67,3 +67,4 @@ I want to build practical experience and learn from developers around the world.
 
 Open source is an important part of the Web3 ecosystem. By learning, collaborating, and contributing, developers can help improve blockchain technology and build a stronger decentralized community.
 Learn Together, Build Together, and Contribute to Web3!
+****Understanding DAO – Decentralized Autonomous Organizations**
