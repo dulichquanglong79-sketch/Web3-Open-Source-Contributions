@@ -115,3 +115,14 @@ Blockchain provides a transparent environment for recording governance activitie
 Smart contracts can automate certain organizational processes and help enforce predefined rules.
 
 This allows members to verify important decisions and transactions.
+6. Benefits of DAOs
+
+Greater community participation.
+
+Transparent decision-making.
+
+Reduced dependence on centralized management.
+
+Global collaboration.
+
+Open governance processes.
