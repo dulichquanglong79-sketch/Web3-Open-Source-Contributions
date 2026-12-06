@@ -133,6 +133,23 @@ Low voter participation.
 Governance attacks and manipulation.
 
 Smart contract vulnerabilities.
+Difficult decision-making processes.
+
+Unequal distribution of voting power.
+
+8. My Learning Activities
+
+Studied the concept of decentralized organizations.
+
+Learned how DAO governance works.
+
+Explored community voting mechanisms.
+
+Studied the role of governance tokens.
+
+Learned how smart contracts support decentralized governance.
+
+Explored DAO projects within the Web3 ecosystem.
 
 
 
