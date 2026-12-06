@@ -108,3 +108,10 @@ Voting on important decisions.
 Managing community resources.
 
 Supporting project development.
+5. The Role of Blockchain in DAOs
+
+Blockchain provides a transparent environment for recording governance activities.
+
+Smart contracts can automate certain organizational processes and help enforce predefined rules.
+
+This allows members to verify important decisions and transactions.
