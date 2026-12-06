@@ -58,3 +58,8 @@ Studied the Git commit workflow.
 Learned the purpose of issues and pull requests.
 
 Explored opportunities to contribute to blockchain projects.
+7. My Future Goals
+
+My goal is to become a more active open-source contributor by improving my programming knowledge, participating in Web3 communities, and contributing useful changes to public repositories.
+
+I want to build practical experience and learn from developers around the world.
