@@ -93,3 +93,18 @@ Smart contract automation.
 Global participation.
 
 Open community collaboration.
+4. What Is DAO Governance?
+
+DAO governance is the process through which community members participate in managing a decentralized project.
+
+Common governance activities include:
+
+Creating proposals.
+
+Discussing new ideas.
+
+Voting on important decisions.
+
+Managing community resources.
+
+Supporting project development.
