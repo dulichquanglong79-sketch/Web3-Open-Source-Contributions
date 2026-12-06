@@ -80,3 +80,16 @@ DAOs typically use smart contracts and governance mechanisms to manage community
 Members may hold governance tokens that provide voting rights on proposals.
 
 The community can discuss, vote, and decide how a project should develop.
+3. Key Features of DAOs
+
+Decentralized governance.
+
+Community-driven decision-making.
+
+Transparent voting processes.
+
+Smart contract automation.
+
+Global participation.
+
+Open community collaboration.
