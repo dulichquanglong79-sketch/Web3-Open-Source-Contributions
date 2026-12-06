@@ -73,3 +73,10 @@ Learn Together, Build Together, and Contribute to Web3!
 A Decentralized Autonomous Organization (DAO) is an organization that uses blockchain technology and smart contracts to coordinate activities and manage decisions.
 
 Instead of relying entirely on traditional management structures, DAO members can participate in decision-making through transparent governance systems.
+2. How Does a DAO Work?
+
+DAOs typically use smart contracts and governance mechanisms to manage community decisions.
+
+Members may hold governance tokens that provide voting rights on proposals.
+
+The community can discuss, vote, and decide how a project should develop.
