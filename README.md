@@ -126,3 +126,14 @@ Reduced dependence on centralized management.
 Global collaboration.
 
 Open governance processes.
+7. Challenges of DAOs
+
+Low voter participation.
+
+Governance attacks and manipulation.
+
+Smart contract vulnerabilities.
+
+Difficult decision-making processes.
+
+Unequal distribution of voting power.
