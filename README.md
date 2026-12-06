@@ -45,3 +45,16 @@ Submitting pull requests.
 Reviewing other contributions.
 
 Participating in project discussions.
+6. My Learning Activities
+
+Explored GitHub repositories related to Web3.
+
+Learned about public and private repositories.
+
+Practiced creating and updating README files.
+
+Studied the Git commit workflow.
+
+Learned the purpose of issues and pull requests.
+
+Explored opportunities to contribute to blockchain projects.
