@@ -151,5 +151,8 @@ Learned how smart contracts support decentralized governance.
 
 Explored DAO projects within the Web3 ecosystem.
 
+9. Future Learning Goals
+
+I plan to explore real DAO communities, understand governance proposals, and learn how blockchain technology enables decentralized decision-making.
 
 
