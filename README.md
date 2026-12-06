@@ -155,4 +155,6 @@ Explored DAO projects within the Web3 ecosystem.
 
 I plan to explore real DAO communities, understand governance proposals, and learn how blockchain technology enables decentralized decision-making.
 
+**Learn, Participate, and Build a Decentralized Future!**
+
 
