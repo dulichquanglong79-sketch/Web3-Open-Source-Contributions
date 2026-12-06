@@ -28,3 +28,20 @@ Reviewing code changes.
 Adding new features.
 
 Writing and improving tests.
+5. Understanding GitHub Contributions
+
+GitHub provides tools that allow developers to collaborate on open-source projects.
+
+Some important activities include:
+
+Creating repositories.
+
+Making meaningful commits.
+
+Opening issues.
+
+Submitting pull requests.
+
+Reviewing other contributions.
+
+Participating in project discussions.
